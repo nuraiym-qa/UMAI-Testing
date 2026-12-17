@@ -86,6 +86,8 @@
 | `bug_reports.xlsx` | Баг-репорты по Mobile, Mobile + Admin и API |
 | `UMAI API.postman_collection.json` | Коллекция API-запросов для Postman |
 
+> **Примечание по API (декабрь 2026):** на момент публикации портфолио тестовый сервер проекта временно возвращает `503 Service Unavailable`. Сама коллекция `UMAI API.postman_collection.json` содержит актуальные на момент тестирования запросы, структуру, заголовки и проверки (status codes, negative cases, rate limiting).
+
 ---
 
 ## Результаты тестирования
